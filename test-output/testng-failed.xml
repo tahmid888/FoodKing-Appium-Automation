@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.foodKing.foodKing.tests.TC07_SearchFunctionalityTest">
+      <class name="com.foodKing.foodKing.tests.TC08_NoSearchResultTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="searchFunctionality" invocation-numbers="0"/>
+          <include name="noSearchResult" invocation-numbers="0"/>
         </methods>
-      </class> <!-- com.foodKing.foodKing.tests.TC07_SearchFunctionalityTest -->
+      </class> <!-- com.foodKing.foodKing.tests.TC08_NoSearchResultTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -30,6 +30,12 @@ public class SearchPage extends AndroidActions {
 
 	private By searchInput = AppiumBy.xpath("//android.widget.EditText");
 
+	// @AndroidFindBy(xpath = "//android.view.View[@content-desc=\"No Item
+	// Available\"]")
+	// private WebElement noSearchMessage;
+
+	private By noSearchMessage = AppiumBy.xpath("//android.view.View[@content-desc=\"No Item Available\"] ");
+
 	public void clickSearch() {
 		searchFieldBar.click();
 	}
@@ -47,6 +53,11 @@ public class SearchPage extends AndroidActions {
 		By locator = AppiumBy.xpath("//android.view.View[contains(@content-desc,'Items Available')]");
 		WebElement element = waitForElementVisible(locator, 15);
 		return element.getAttribute("contentDescription");
+	}
+
+	public String getNoSearchResult() {
+		WebElement input = waitForElementVisible(noSearchMessage, 10);
+		return input.getAttribute("contentDescription");
 	}
 
 }

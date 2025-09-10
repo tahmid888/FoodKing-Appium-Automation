@@ -28,5 +28,9 @@
 	},
 	{
 		"search":"Burger"
+	},
+	{
+			
+		"wrongSearch":"Pasta"
 	}
 ]
